@@ -4,8 +4,11 @@ Wcag audit.
 
 Passed audits:
 Alle atributen zijn goed aangegeven
+
 Er is genoeg kleur contrast
+
 De skip links zijn goed
+
 De knoppen en links zijn groot en duidelijk genoeg
 
 Problemen:
